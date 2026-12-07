@@ -1,0 +1,17 @@
+{
+    "client_id": "PASTE_APPLICATION_ID_HERE",
+    "type": "watching",
+    "state": "YOUR_CUSTOMIZE_STATE_HERE", 
+    "details": "YOUR_MAIN/BOLD_LINE_HERE",
+    "large_text": "YOUR_HEADER_HERE",
+    "large_image": "YOUR_MAIN_IMAGE_LINK_HERE",
+    "small_image": "",
+    "small_text": "",
+    "show_timer": true,
+    "start_hours_ago": 0,
+    "buttons": [
+        { "label": "LABEL_NAME_OF_YOUR_PRIMARY_BUTTON_HERE", "url": "YOUR_PRIMARY_BUTTON_URL_HERE" },
+        { "label": "LABEL_NAME_OF_YOUR_SECONDARY_BUTTON_HERE", "url": "YOUR_SECONDARY_BUTTON_URL_HERE" }
+        
+    ]
+}

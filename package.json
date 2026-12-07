@@ -1,0 +1,8 @@
+{
+    "name": "custom-rpc",
+    "version": "1.0.0",
+    "private": true,
+    "dependencies": {
+        "@xhayper/discord-rpc": "latest"
+    }
+}
